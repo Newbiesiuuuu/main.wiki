@@ -6,7 +6,7 @@
 <br>
 
 # 1. 서비스 소개
-> 대충 소개글
+> 소개글
 ---
 <br>
 
@@ -53,11 +53,73 @@
 </table>
 
 ### 팀 소개 혹은 팀 활동을 하며 느낀점
-1. ㅁㄴㅇㅁㄴㅇ
-ㅁㄴㅇㅁㄴㅇㅁㄴㅇ
-ㅁㄴㅇㅁㄴㅇ
-2. ㅁㄴㅇㅁㄴㅇㅁㄴ
-ㅁㄴㅇㅁㄴㅇㅁㄴㅇ
-ㅁㄴㅇㅁㄴㅇㅁㄴ
+---
+<br>
+
+# 3. 프로젝트를 하며 특히 신경 쓴 점 
+---
+<br>
+
+# 4. 기능
+### 무슨무슨 기능
+- 설명
+### 무슨무슨 기능
+- 설명
+
+---
+<br>
+
+# 5. Figma 시안
+피그마 사진 넣을 곳
+
+---
+<br>
+
+# 6. ERD 설계
+ERD 사진 넣을 곳
+
+---
+<br>
+
+# 7. 프로젝트 구조
+프로젝트 구조 사진 넣을 곳
+
+---
+<br>
+
+# 8. 기술 스택
+### FrontEnd
+<img src="https://camo.githubusercontent.com/ab4c3c731a174a63df861f7b118d6c8a6c52040a021a552628db877bd518fe84/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f72656163742d2532333230323332612e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d253233363144414642" alt="React" data-canonical-src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&amp;logo=react&amp;logoColor=%2361DAFB">
+
+---
+<br>
+
+# 9. Git Branch 전략
+```
+# main
+# develop
+```
+---
+<br>
+
+# 10. Commit Message 컨벤션
+```
+# ✨ feat : 新機能のコミット
+# 🐛 fix : バグ修正のためのコミット
+# 👷 build : ビルド関連ファイル修正のコミット
+# 🔨 chore : その他細かい修正のコミット(その他変更)
+# 💚 ci : CI関連設定修正のコミット
+# 📝 docs : ドキュメント修正のコミット
+# 💄 style : UIスタイルに関するコミット
+# 🎨 refactor : コードのリファクタリングに対するコミット
+# ✅ test : テストコードの修正に対するコミット
+# 🎉 init : プロジェクト開始のコミット
+# 🔖 release: リリースへのコミット
+# ➕ plus : add dependency
+# ➖ minus : remove dependency
+```
+
+
+
 
 
