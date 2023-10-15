@@ -17,28 +17,48 @@
 |                                               [@hetame1](https://github.com/hetame1)                                               |                                          [@JOHYEONJUN39](https://github.com/JOHYEONJUN39)                                          |                                                  [@Hyn2](https://github.com/Hyn2)                                                  |                                               [@Ydaehan](https://github.com/Ydaehan)                                               |
 
 ### 팀 소개
-> 
+> Newbiesiuuuu는 초보자를 뜻하는 Newbie들이 부족한 부분을 서로 채워가자는 마음으로 모인 팀입니다. 
+### 💡TMI:  
+<aside>
+<picture> <img src="https://i.namu.wiki/i/VSBATegF0OtodUEtm_ONQRyuvPq33Leo6Vxi6-stDjU9Z7BqO-iFlBd1E_B-NtkSxXdce_qNkvjdX1PDLRNPhQ.gif" width=300px> </picture>
+</aside>
 
 ---
 <br>
 
 # 3. 기능
-### 무슨무슨 기능
-- 설명
-### 무슨무슨 기능
-- 설명
+### 게시글
+**작성**
+- 태그
+- 이미지 
+
+**수정**   
+**삭제**
+### 검색
+**제목, 내용 검색**   
+**태그 검색**
+
+### 댓글 
+**작성**   
+**수정**   
+**삭제**   
+**좋아요**
+
+### 로그인
+**로그인**   
+**회원가입**   
 
 ---
 <br>
 
 # 4. ERD 설계
-ERD 사진 넣을 곳
+<img width="1495" alt="스크린샷 2023-10-16 오전 12 45 04" src="https://github.com/Newbiesiuuuu/main/assets/121005861/6d66d0f9-a031-4eb2-8a9c-b73b659f8bdc">
 
 ---
 <br>
 
 # 5. 프로젝트 구조
-프로젝트 구조 사진 넣을 곳
+
 
 ---
 <br>
